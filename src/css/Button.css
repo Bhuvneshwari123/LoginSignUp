@@ -1,0 +1,57 @@
+.gradient-btn {
+  height: 56px;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  outline: none;
+
+  /* Gradient */
+  background: linear-gradient(90deg, #7f13ec 0%, #2563eb 100%);
+
+  /* Text */
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+
+  /* Alignment */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  /* Shadow (Figma same) */
+  box-shadow: 0px 4px 6px rgba(127, 19, 236, 0.25),
+    0px 10px 15px rgba(127, 19, 236, 0.25);
+
+  transition: all 0.3s ease;
+}
+
+/* Full width (528px jaisa behave karega container ke hisab se) */
+.full-width {
+  width: 100%;
+}
+
+/* Hover effect */
+.gradient-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0px 6px 10px rgba(127, 19, 236, 0.3),
+    0px 14px 20px rgba(127, 19, 236, 0.3);
+}
+
+/* Click effect */
+.gradient-btn:active {
+  transform: scale(0.98);
+}
+
+/* Text wrapper */
+.btn-text {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Arrow */
+.arrow {
+  font-size: 18px;
+}

@@ -1,0 +1,99 @@
+.footerContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 16px;
+  text-align: center;
+}
+
+/* resend text */
+.footerText {
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.footerText span {
+  color: #7f13ec;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* return */
+.returnText {
+  cursor: pointer;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+/* social icons */
+.socialIcons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+
+.socialIcons svg {
+  width: 32px;
+  height: 32px;
+  color: #6b7280;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.socialIcons svg:hover {
+  color: #7f13ec;
+}
+@media (max-width: 480px) {
+  .footerContainer {
+    gap: 10px;
+    margin-top: 12px;
+  }
+
+  .footerText {
+    font-size: 13px;
+  }
+
+  .returnText {
+    font-size: 13px;
+  }
+
+  .socialIcons {
+    gap: 16px; /* less space */
+  }
+
+  .socialIcons svg {
+    width: 26px;
+    height: 26px;
+  }
+}
+@media (min-width: 1200px) {
+  .footerContainer {
+    gap: 14px;
+  }
+
+  .socialIcons svg {
+    width: 34px;
+    height: 34px;
+  }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+  .footerContainer {
+    gap: 12px;
+  }
+
+  .socialIcons {
+    gap: 20px;
+  }
+
+  .socialIcons svg {
+    width: 28px;
+    height: 28px;
+  }
+}
