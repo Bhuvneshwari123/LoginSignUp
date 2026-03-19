@@ -65,7 +65,7 @@
   }
 
   .socialIcons {
-    gap: 16px; /* less space */
+    gap: 16px;
   }
 
   .socialIcons svg {

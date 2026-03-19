@@ -206,7 +206,7 @@
 /* input */
 .inputWrapper input {
   width: 100%;
-  padding: 12px 40px 12px 14px; /* right padding for icon */
+  padding: 12px 40px 12px 14px;
   border: 1px solid #e5e7eb;
   border-radius: 10px;
 }
@@ -278,13 +278,13 @@
   font-size: 16px;
   font-weight: 400;
   line-height: 25px;
-  color: #6b7280; /* grey */
+  color: #6b7280;
 }
 
 /* Create account */
 .footerText span {
   font-weight: 600;
-  color: #6938ef; /*  purple */
+  color: #6938ef;
   text-decoration: underline;
   cursor: pointer;
   margin-left: 4px;
